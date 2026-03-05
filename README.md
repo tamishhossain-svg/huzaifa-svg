@@ -1,4 +1,4 @@
-# Hi, I'm HUzaifa Islam
+# Hi, I'm Huzaifa Islam
 
 Cybersecurity Enthusiast
 
@@ -12,4 +12,4 @@ Projects:
 - BankSecure Audit
 
 Contact:
-Email: tamishhossain@gmail.com
+Email: lafinislam@gmail.com
